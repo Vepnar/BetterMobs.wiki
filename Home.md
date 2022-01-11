@@ -3,6 +3,8 @@ _BetterMobs is a highly configurable Minecraft plugin which allows you to make m
 ## Index
 * [Permissions](#permissions)
 * [Statistics](#statistics)
+* [Modules](https://github.com/Vepnar/BetterMobs/wiki/Modules)
+* * [Skeleton Tactics](https://github.com/Vepnar/BetterMobs/wiki/Modules#skeleton-tactics)
 
 ## Permissions
 Each command in BetterMobs has custom permissions. This can be used to tune the rights of the staff members. It is recommended to add all permissions to moderators & admins.
