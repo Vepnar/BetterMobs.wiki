@@ -1,4 +1,3 @@
-# Permissions
 Each command in BetterMobs has custom permissions. This can be used to tune the rights of the staff members. It is recommended to add all permissions to moderators & admins.
 
 | Permission |Default | Functionality |
