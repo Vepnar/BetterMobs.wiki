@@ -3,6 +3,14 @@ _
 
 ## Index
 * [Permissions](/permission)
-* [Statistics](/statistics)
-* [Modules](/modules)
-* * [Skeleton Tactics](/skeletontactics)
+* [Statistics](#statistics)
+
+## Statistics
+BetterMobs collects anonymous statistics. These statistics are being used to motivate me developing the application & make the plugin more usable for people. These statistics are public and can be found on [bStats](https://bstats.org/plugin/bukkit/BetterMobs/13769). For some reason, most people don't enable any module which depresses me. Why download the plugin if you are not using any of it's features?
+
+### What the statistics influenced so far
+* Notify admins when they're using an outdated version of the plugin.
+
+### Opt-out
+If you don't like anonymous statistics and want to opt-out you can easily do that with the following steps.
+Open the file `/plugins/bStats/config.yml` and set `enabled` to false.
