@@ -10,9 +10,15 @@ Skeleton Tactics makes skeleton more aware of the situation they're in. When the
 This can be applied to normal skeletons and wither skeletons. To balance this mechanic, normal skeletons will not switch to their melee weapon when it is day. In this way, skeletons take less risk and are more likely to survive another day. Wither skeletons have a special bow that always shoots fire arrows. To keep their advantage over normal skeletons.
 
 All these settings can be changed in the configuration file.
-```
-includeWitherSkeleton: true
-witherSkeletonShootFire: true
-meleeRadius: 6
-scanRadius: 12
-```
+
+## Creeper Potential
+This makes it possible to spawn charged creepers in the wild, without requiring a lightning strike. The occurrence of the charged creeper can be configured.
+
+## Ender Rage
+The Enderman worked hard to create the dragon and the crystals, when the player hurts one of their creations, they will enrage the Enderman.
+The Enderman will attack the player and seek revenge. This adds an extra challenge to the end dimension.
+
+This is all configurable, from the amount of Enderman to enrage to the cooldown between each rage event.
+
+## Energized Dragon
+We never wanted a lazy dragon in the end. This prevents the dragon from sitting on the portal. Thus making it harder to kill the dragon with beds.
