@@ -12,6 +12,7 @@ This can be applied to normal skeletons and wither skeletons. To balance this me
 All these settings can be changed in the configuration file.
 
 ## Creeper Potential
+![Energized Creeper Preview](https://github.com/Vepnar/BetterMobs/blob/master/docs/images/EnergizedCreeper.png)
 This makes it possible to spawn charged creepers in the wild, without requiring a lightning strike. The occurrence of the charged creeper can be configured.
 
 ## Ender Rage
@@ -21,4 +22,11 @@ The Enderman will attack the player and seek revenge. This adds an extra challen
 This is all configurable, from the amount of Enderman to enrage to the cooldown between each rage event.
 
 ## Energized Dragon
+![Energized Dragon Preview](https://github.com/Vepnar/BetterMobs/blob/master/docs/images/EnergizedDragon.png)
 We never wanted a lazy dragon in the end. This prevents the dragon from sitting on the portal. Thus making it harder to kill the dragon with beds.
+
+## Evil saint
+In Vanilla Minecraft only the Enderdragon & the Wither can regenerate. This module allows monsters like zombies & skeletons to slowly regenerate over time, similar to players. This results in them being just a little stronger than usual.
+
+## Magical Creepers
+This allows creepers to spawn with effects. This can make the player stronger or make the player use exploded creepers in their advantage.
