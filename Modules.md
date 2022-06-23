@@ -7,6 +7,7 @@ Allow cave spiders to spawn outside of caves.
 
 ## Creeper Potential
 ![Energized Creeper Preview](https://github.com/Vepnar/BetterMobs/blob/master/docs/images/EnergizedCreeper.png)
+
 This makes it possible to spawn charged creepers in the wild, without requiring a lightning strike. The occurrence of the charged creeper can be configured. This is a nice feature to have when thunder is disabled.
 
 ## Dominant Skeleton
@@ -17,6 +18,7 @@ Make Enderman protect their valuable assets, such as the end crystals and the dr
 
 ## Energized Dragon
 ![Energized Dragon Preview](https://github.com/Vepnar/BetterMobs/blob/master/docs/images/EnergizedDragon.png)
+
 We never wanted a lazy dragon in the end. This prevents the dragon from sitting on the portal. Thus making it harder to kill the dragon with beds.
 
 ## Evil saint
